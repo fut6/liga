@@ -1,0 +1,317 @@
+/* Estilos Globales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ============================
+   TOP HEADER (Barra Azul) - Sin cambios, funciona bien
+   ============================ */
+.top-header {
+    height: 32px;
+    width: 100%;
+    background-color: rgb(70, 101, 150);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 10; /* Aumentado para estar sobre todo */
+}
+
+.top-header-img {
+    height: 15px;
+    padding-inline-start: 12px;
+    margin-left: 10px;
+}
+
+.top-header-right {
+    display: flex;
+    height: 100%;
+    align-items: center;
+    margin-right: 14px;
+}
+
+.top-header-right a {
+    text-decoration: none;
+    color: white;
+    margin-right: 11px;
+    font-size: 12px;
+}
+
+.top-header-right a:hover {
+    color: #f5c46c;
+}
+
+/* ============================
+   NAV BAR (Barra Lila Principal) - Sin cambios, funciona bien
+   ============================ */
+.nav-bar {
+    height: 64px;
+    width: 100%;
+    background-color: #550065;
+    display: flex;
+    align-items: center;
+    margin-top: 32px;
+    position: fixed;
+    top: 0; /* Asegurar posición arriba */
+    z-index: 10;
+}
+
+.burger {
+    height: 28px;
+    width: 28px;
+    color: white;
+    margin: 0 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.nav-img {
+    width: 65px;
+    margin-right: 36px;
+}
+
+.navegador {
+    margin-right: auto; /* Empuja el resto a la derecha */
+}
+
+.navegador a {
+    margin-right: 20px;
+    font-size: 13px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.navegador a:hover {
+    color: #f5c46c;
+}
+
+.idioma {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    margin-right: 15px;
+    color: white;
+}
+
+.idioma p {
+    font-size: 14px;
+    font-weight: 500;
+    margin-right: 5px;
+}
+
+.idioma span {
+    font-size: 10px;
+}
+
+.buscador {
+    display: flex;
+    align-items: center;
+    border-radius: 30px;
+    padding: 6px 12px;
+    background-color: hsla(0, 0%, 100%, 0.15);
+    color: white;
+    cursor: pointer;
+    margin-right: 15px;
+}
+
+.buscador p {
+    font-size: 13px;
+    margin-left: 6px;
+}
+
+.buscador span {
+    font-size: 12px;
+}
+
+.cuenta {
+    cursor: pointer;
+    margin-right: 15px;
+    color: white;
+}
+
+.cuenta-span {
+    font-size: 20px;
+}
+
+/* ============================
+   SECCIÓN PRINCIPAL MEJORADA (LAYOUT DE 2 COLUMNAS)
+   ============================ */
+.main-content-layout {
+    margin-top: 96px; /* Empuja debajo de las dos barras fijas */
+    display: grid;
+    grid-template-columns: 25% 75%; /* Columnas fijas: 25% para patrocinadores, 75% para noticia */
+    min-height: 576px; /* Altura que definiste en el aside */
+}
+
+/* COLUMNA IZQUIERDA (aside) */
+.main-aside {
+    background-color: #fcfcfc; /* Fondo clarito de la web real */
+    border-right: 1px solid #eee; /* Línea divisoria suave */
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    color: #333; /* Texto oscuro para esta sección */
+}
+
+/* Sección Hublot */
+.sponsor-container {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.hublot-logo {
+    width: 100px;
+    margin-bottom: 20px;
+}
+
+.hublot-watch {
+    width: 120px;
+    margin-bottom: 10px;
+}
+
+.sponsor-label {
+    font-size: 10px;
+    color: #999;
+    font-weight: 600;
+}
+
+/* Sección Título "Partidos" */
+.matches-header {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #550065; /* Color lila para títulos */
+}
+
+/* Tarjeta de Partido */
+.match-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 15px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.match-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    color: #666;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.match-stadium {
+    font-size: 11px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.team-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.team-info {
+    display: flex;
+    align-items: center;
+}
+
+.flag {
+    width: 20px;
+    margin-right: 8px;
+}
+
+.team-name {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.team-score {
+    font-size: 16px;
+    font-weight: 700;
+    color: #333;
+}
+
+.final-badge {
+    background-color: #9333ea; /* Color morado suave para final */
+    color: white;
+    font-size: 9px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* COLUMNA DERECHA (Hero Noticia) */
+.hero-main-content {
+    background-image: url('img/header-imagen.jpg');
+    background-size: cover;
+    background-position: center left;
+    position: relative;
+    display: flex;
+    align-items: flex-end; /* Texto al final de la columna */
+}
+
+/* Gradiente para que el texto se lea bien sobre la imagen */
+.hero-overlay {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(85,0,101,0) 0%, rgba(85,0,101,0.5) 60%, rgba(85,0,101,0.9) 100%);
+    padding: 60px;
+    display: flex;
+    align-items: flex-end;
+    position: relative;
+}
+
+.hero-text-container {
+    color: white;
+    max-width: 800px;
+}
+
+.hero-title {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero-subtitle {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    opacity: 0.9;
+}
+
+/* Flecha de scroll */
+.scroll-arrow {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: hsla(0, 0%, 100%, 0.2);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
